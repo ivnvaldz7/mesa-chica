@@ -3,7 +3,7 @@ create extension if not exists pgcrypto;
 create table if not exists public.households (
   id uuid primary key default gen_random_uuid(),
   name text not null check (char_length(trim(name)) between 2 and 60),
-  invite_code text not null unique default upper(encode(gen_random_bytes(5), 'hex')),
+  invite_code text not null unique default upper(encode(extensions.gen_random_bytes(5), 'hex')),
   created_by uuid not null references auth.users(id) on delete restrict,
   created_at timestamptz not null default now()
 );

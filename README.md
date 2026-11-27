@@ -32,13 +32,13 @@ Vite muestra una dirección local. Abrila en Chrome, Safari o Edge. Sin las vari
 
 ## Publicación
 
-El flujo de GitHub Actions compila y publica cada actualización de `main` en GitHub Pages. En la configuración del repositorio se mantienen:
+GitHub Actions compila cada actualización de `main`. La publicación en Pages se ejecuta manualmente después de validar la liberación. En la configuración del repositorio se mantienen:
 
 - Variable `VITE_SUPABASE_URL` con la URL del proyecto de Supabase.
 - Secreto `VITE_SUPABASE_ANON_KEY` con la clave pública del proyecto. Nunca agregar la clave `service_role` ni el secreto OAuth a GitHub.
 
 La cotización pública de BNA se consulta mediante la Edge Function `bna-rate` de Supabase. Para configurar o revisar el inicio con Google y los redirects, seguir [Google y multiusuario](./GOOGLE_Y_MULTIUSUARIO.md).
 
-Para publicar cambios: subir los cambios a `main`; GitHub Actions ejecuta la compilación y despliega `dist` en Pages. La primera publicación requiere que Pages use la fuente **GitHub Actions**.
+Para publicar cambios: subirlos a `main`, confirmar que la compilación terminó correctamente, validar la liberación y luego ejecutar manualmente el flujo **Build and publish Mesa Chica**. Pages usa la fuente **GitHub Actions**.
 
 La estimación en USD usa el cambio vendedor BNA y permite incluir la percepción ARCA del 30% cuando el resumen se pagará en pesos, y el IVA de servicios digitales del 21% cuando corresponda. El valor final depende del tipo de compra y del resumen; se puede ajustar antes de marcarlo pagado. La normativa de percepción vigente indica 30% y cambio vendedor BNA del día hábil anterior al resumen: [ARCA, importe y tipo de cambio](https://www.arca.gob.ar/regimen-devolucion-percepciones/percepcion/importe.asp). La lectura de comprobantes y las funciones de IA quedan para v2.

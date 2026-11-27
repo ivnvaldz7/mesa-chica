@@ -25,14 +25,14 @@ Si el consentimiento de Google está en modo **Testing**, agregá en **Google Au
 
 ## Publicación de la web
 
-El workflow `.github/workflows/pages.yml` compila y publica la app en GitHub Pages cada vez que hay un push a `main`. El repositorio define:
+El workflow `.github/workflows/pages.yml` compila la app cada vez que hay un push a `main`. La publicación en GitHub Pages se ejecuta manualmente después de validar la liberación. El repositorio define:
 
 - `VITE_SUPABASE_URL` como variable de Actions.
 - `VITE_SUPABASE_ANON_KEY` como secreto de Actions.
 
 La clave `anon` es pública para el cliente y está protegida por las políticas RLS. No cargues una `service_role` ni un Client Secret en Actions.
 
-La migración de datos está en `supabase/migrations/202611260001_households_google_auth.sql`. La cotización diaria vive en `supabase/functions/bna-rate/` y no requiere secretos de usuario.
+Las migraciones de datos están en `supabase/migrations/`. La cotización diaria vive en `supabase/functions/bna-rate/` y no requiere secretos de usuario.
 
 ## Invitaciones y primer ingreso
 

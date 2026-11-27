@@ -1,0 +1,19 @@
+{
+  "name": "Mesa Chica",
+  "short_name": "Mesa Chica",
+  "description": "La plata de la casa, a la vista de todos.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fef9ed",
+  "theme_color": "#40223c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+`banco-provincia.svg` es el logo institucional de Banco Provincia (versión 2021), obtenido de [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Banco_Provincia_(Bs.As.,_2021).svg). La ficha indica como fuente el sitio de Banco Provincia y marca el gráfico como dominio público; el nombre y emblema siguen siendo una marca de la entidad.
